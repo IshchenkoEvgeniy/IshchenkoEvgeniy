@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=IshchenkoEvgeniy&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=ru&hide=html,css,javascript,batchfile,powershell,cmake,jupyter notebook,standard ml,gdshader
+          options: username=IshchenkoEvgeniy&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&locale=ru&hide=html,css,javascript,batchfile,powershell,cmake,jupyter notebook,standard ml,gdshader
           path: profile/top-langs.svg
           token: ${{ secrets.METRICS_TOKEN }}
           fail_on_error: true
