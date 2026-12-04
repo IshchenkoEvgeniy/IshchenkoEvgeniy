@@ -39,8 +39,8 @@
 ### 📊 Статистика
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=IshchenkoEvgeniy&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshchenkoEvgeniy&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IshchenkoEvgeniy&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IshchenkoEvgeniy&theme=tokyonight" alt="Top languages" />
 </p>
 
 <p align="center">
