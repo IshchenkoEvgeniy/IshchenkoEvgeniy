@@ -33,11 +33,8 @@
 ### 📊 Статистика
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IshchenkoEvgeniy&theme=tokyonight" alt="GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="./metrics.languages.svg" alt="Языки во всех репозиториях" />
+  <img height="195" src="./profile/stats.svg" alt="Статистика GitHub" />
+  <img height="195" src="./profile/top-langs.svg" alt="Языки во всех репозиториях" />
 </p>
 
 <p align="center">
