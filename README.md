@@ -34,7 +34,10 @@
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IshchenkoEvgeniy&theme=tokyonight" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IshchenkoEvgeniy&theme=tokyonight" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="./metrics.languages.svg" alt="Языки во всех репозиториях" />
 </p>
 
 <p align="center">
