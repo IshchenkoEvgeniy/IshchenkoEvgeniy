@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:725D93,100:E8A56B&height=160&section=header&text=Евгений%20Ищенко&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="header" />
-</p>
-
-<p align="center">
   <a href="https://github.com/IshchenkoEvgeniy">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E8A56B&center=true&vCenter=true&width=520&lines=Делаю+офлайн-приложения+для+Windows+и+Android;Пишу+воксельный+движок+на+C%2B%2B20+и+Rust;Плагины+для+Obsidian+и+инструменты+для+себя;Работаю+в+паре+с+ИИ-агентами" alt="typing" />
   </a>
